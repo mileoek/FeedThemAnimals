@@ -1,0 +1,5 @@
+C:/Users/mileo/My project (2)/.utmp/RelWithDebInfo/6p5p1dj6/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/mileo/My project (2)/.utmp/RelWithDebInfo/6p5p1dj6/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/mileo/My project (2)/.utmp/RelWithDebInfo/6p5p1dj6/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/mileo/My project (2)/.utmp/RelWithDebInfo/6p5p1dj6/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/mileo/My project (2)/.utmp/RelWithDebInfo/6p5p1dj6/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
